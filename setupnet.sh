@@ -1,5 +1,5 @@
 #!/bin/bash
-
+echo "Não esqueça do padrão de ip de ambiente de homologa e ambiente de produção"
 set -e
 
 read -p "Interface de rede (ex: enp0s3): " IFACE
